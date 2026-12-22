@@ -8,6 +8,7 @@
 #mv ./dse-static-data/data .
 #rm -rf ./dse-static-data
 mkdir -p data/data
+mkdir -p data/indices
 echo "fetch imprint"
 ./shellscripts/dl_imprint.sh
 

@@ -40,7 +40,7 @@
                             </item>
                         </xsl:for-each>
                     </list>
-                    <list>
+                    <!-- <list>
                         <head>Indices</head>
                         <xsl:for-each select="collection('../data/indices?select=*.xml')//tei:TEI">
                             <xsl:sort>
@@ -53,7 +53,7 @@
                                 <ptr target="{$xmlid}"/>
                             </item>
                         </xsl:for-each>
-                    </list>
+                    </list> -->
                     <list>
                         <head>Meta</head>
                         <xsl:for-each select="collection('../data/meta?select=*.xml')//tei:TEI">
