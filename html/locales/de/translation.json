@@ -1,5 +1,4 @@
 {
-    "navbar__skip": "Zum Inhalt springen",
     "navbar__project": "Projekt",
     "navbar__about": "Über das Projekt",
     "navbar__toc": "Editionseinheiten",
@@ -10,5 +9,13 @@
     "navbar__places": "Orte",
     "navbar__orgs": "Organisationen",
     "navbar__works": "Werke",
-    "navbar__search": "Suche"
+    "navbar__search": "Suche",
+    "navbar__imprint": "Impressum",
+    "navbar__gallery": "Digitalisate",
+    "navbar__skip": "Skip",
+    "navbar__data": "Datenvisualisierung",
+    "blockquote__zitation": "Zitation",
+    "blockquote__hrsg": "herausgegeben von",
+    "team__pi": "Projektleitung",
+    "about__title": "Über das Projekt"
 }

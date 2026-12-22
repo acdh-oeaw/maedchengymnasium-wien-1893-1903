@@ -23,7 +23,7 @@
                 <xsl:call-template name="html_head">
                     <xsl:with-param name="html_title" select="$doc_title"></xsl:with-param>
                 </xsl:call-template>
-                <xsl:call-template name="zoterMetaTags"></xsl:call-template>
+                <xsl:call-template name="zoterMetaTags" />
             </head>            
             <body class="d-flex flex-column h-100">
                 <xsl:call-template name="nav_bar"/>

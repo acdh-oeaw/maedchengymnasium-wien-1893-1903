@@ -11,6 +11,7 @@
     <xsl:import href="./partials/html_footer.xsl"/>
     <xsl:import href="./partials/blockquote.xsl"/>
     <xsl:import href="./partials/zotero.xsl"/>
+    <xsl:import href="./partials/shared.xsl"/>
     <xsl:output encoding="UTF-8" media-type="text/html" method="html" version="5.0" indent="yes" omit-xml-declaration="yes"/>
 
 
@@ -18,6 +19,12 @@
         <xsl:variable name="doc_title">
             <xsl:value-of select=".//tei:title[@type='main'][1]/text()"/>
         </xsl:variable>
+
+        <xsl:variable name="doc_title_i18n">
+            <xsl:value-of select=".//tei:title[@type='main'][1]/@data-i18n"/>
+        </xsl:variable>
+        
+        <xsl:variable name="doc_title_el" select=".//tei:title[@type='main'][1]"/>
         <xsl:variable name="teiSource">
             <xsl:value-of select="data(tei:TEI/@xml:id)"/>
         </xsl:variable>
@@ -47,13 +54,13 @@
                                     <xsl:value-of select="$project_short_title"/>
                                 </a>
                             </li>
-                            <li class="breadcrumb-item active" aria-current="page">
+                            <li class="breadcrumb-item active" aria-current="page" data-i18n="{$doc_title_i18n}">
                                 <xsl:value-of select="$doc_title"/>
                             </li>
                         </ol>
                     </nav>
                     <div class="container">                        
-                        <h1><xsl:value-of select="$doc_title"/></h1>    
+                        <h1><xsl:copy-of select="$doc_title_el/@data-i18n"/><xsl:value-of select="$doc_title"/></h1>    
                         <xsl:apply-templates select=".//tei:body" />
                         <div class="text-center p-4">
                             <xsl:call-template name="blockquote">

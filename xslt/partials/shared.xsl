@@ -8,30 +8,64 @@
     
     <xsl:import href="entities.xsl"/>
 
+    <xsl:template match="tei:body">
+        <xsl:apply-templates/>
+    </xsl:template>
+
     <xsl:template match="tei:div">
         <div><xsl:apply-templates/></div>
     </xsl:template>
+
+    <xsl:template match="tei:head">
+        <h2><xsl:copy-of select="@data-i18n"/><xsl:apply-templates/></h2>
+    </xsl:template>
+
     <xsl:template match="tei:pb">
         <span class="anchor-pb"></span>
         <span class="pb" source="{@facs}"><xsl:value-of select="./@n"/></span>
     </xsl:template>
+
     <xsl:template match="tei:unclear">
         <abbr title="unclear"><xsl:apply-templates/></abbr>
     </xsl:template>
+
     <xsl:template match="tei:del">
         <del><xsl:apply-templates/></del>
     </xsl:template>
+
     <xsl:template match="tei:cit">
         <cite><xsl:apply-templates/></cite>
     </xsl:template>
+
     <xsl:template match="tei:quote">
         <xsl:apply-templates/>
     </xsl:template>
+
     <xsl:template match="tei:date">
         <span class="date"><xsl:apply-templates/></span>
     </xsl:template>
+    
     <xsl:template match="tei:lb">
         <br/>
+    </xsl:template>
+
+     <xsl:template match="tei:*">
+        <xsl:element name="a">
+            <xsl:attribute name="name">
+                <xsl:text>fna_</xsl:text>
+                <xsl:number level="any" format="1" count="tei:note"/>
+            </xsl:attribute>
+            <xsl:attribute name="href">
+                <xsl:text>#fn</xsl:text>
+                <xsl:number level="any" format="1" count="tei:note"/>
+            </xsl:attribute>
+            <xsl:attribute name="title">
+                <xsl:value-of select="normalize-space(.)"/>
+            </xsl:attribute>
+            <sup>
+                <xsl:number level="any" format="1" count="tei:note"/>
+            </sup>
+        </xsl:element>
     </xsl:template>
 
     <xsl:template match="tei:note">
@@ -53,15 +87,25 @@
         </xsl:element>
     </xsl:template>
 
-    <xsl:template match="tei:list[@type='unordered']">
+    <xsl:template match="tei:list">
         <xsl:choose>
             <xsl:when test="ancestor::tei:body">
-                <ul>
-                    <xsl:apply-templates/>
-                </ul>
+                <xsl:choose>
+                    <xsl:when test="@type='ordered'">
+                        <ol>
+                            <xsl:apply-templates/>
+                        </ol>
+                    </xsl:when>
+                    <xsl:otherwise>
+                        <ul>
+                            <xsl:apply-templates/>
+                        </ul>
+                    </xsl:otherwise>
+                </xsl:choose>
             </xsl:when>
         </xsl:choose>
     </xsl:template>
+
     <xsl:template match="tei:item">
         <xsl:choose>
             <xsl:when test="parent::tei:list[@type='unordered']|ancestor::tei:body">
@@ -222,110 +266,6 @@
                 </xsl:choose>
             </xsl:otherwise>
         </xsl:choose>
-    </xsl:template>
-
-    <xsl:template match="tei:listPerson">
-        <xsl:apply-templates/>
-    </xsl:template>
-
-    <xsl:template match="tei:person">
-        <xsl:variable name="selfLink">
-            <xsl:value-of select="concat(data(@xml:id), '.html')"/>
-        </xsl:variable>
-        <xsl:variable name="name" select="normalize-space(string-join(./tei:persName[1]//text()))"></xsl:variable>
-        <div class="modal fade" id="{@xml:id}" tabindex="-1" aria-label="{$name}" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h1 class="modal-title fs-5"><a href="{$selfLink}"><xsl:value-of select="$name"/></a></h1>
-                    </div>
-                    <div class="modal-body">
-                        <xsl:call-template name="person_detail"/>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Schließen</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </xsl:template>
-
-    <xsl:template match="tei:listPlace">
-        <xsl:apply-templates/>
-    </xsl:template>
-
-    <xsl:template match="tei:place">
-        <xsl:variable name="selfLink">
-            <xsl:value-of select="concat(data(@xml:id), '.html')"/>
-        </xsl:variable>
-        <xsl:variable name="name" select="normalize-space(string-join(./tei:placeName[1]//text()))"></xsl:variable>
-        <div class="modal fade" id="{@xml:id}" tabindex="-1" aria-label="{$name}" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h1 class="modal-title fs-5"><a href="{$selfLink}"><xsl:value-of select="$name"/></a></h1>
-                    </div>
-                    <div class="modal-body">
-                        <xsl:call-template name="place_detail"/>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Schließen</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </xsl:template>
-    
-    <xsl:template match="tei:listOrg">
-        <xsl:apply-templates/>
-    </xsl:template>
-
-    <xsl:template match="tei:org">
-        <xsl:variable name="selfLink">
-            <xsl:value-of select="concat(data(@xml:id), '.html')"/>
-        </xsl:variable>
-        <xsl:variable name="name" select="normalize-space(string-join(./tei:orgName[1]//text()))"></xsl:variable>
-        <div class="modal fade" id="{@xml:id}" tabindex="-1" aria-label="{$name}" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h1 class="modal-title fs-5"><a href="{$selfLink}"><xsl:value-of select="$name"/></a></h1>
-                    </div>
-                    <div class="modal-body">
-                        <xsl:call-template name="org_detail"/>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Schließen</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </xsl:template>
-
-    
-    <xsl:template match="tei:listBibl">
-        <xsl:apply-templates/>
-    </xsl:template>
-    
-    <xsl:template match="tei:bibl">
-        <xsl:variable name="selfLink">
-            <xsl:value-of select="concat(data(@xml:id), '.html')"/>
-        </xsl:variable>
-        <xsl:variable name="name" select="normalize-space(string-join(./tei:title[1]//text()))"></xsl:variable>
-        <div class="modal fade" id="{@xml:id}" tabindex="-1" aria-label="{$name}" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-                <div class="modal-content">
-                    <div class="modal-header">
-                        <h1 class="modal-title fs-5"><a href="{$selfLink}"><xsl:value-of select="$name"/></a></h1>
-                    </div>
-                    <div class="modal-body">
-                        <xsl:call-template name="bibl_detail"/>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Schließen</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </xsl:template>    
+    </xsl:template>  
+ 
 </xsl:stylesheet>

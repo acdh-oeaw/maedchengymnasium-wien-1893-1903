@@ -21,10 +21,10 @@
                 </xsl:if>
             </div>
         </footer>
-        <script src="vendor/jquery/jquery-3.7.1.min.js"></script>
-        <script src="vendor/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/jquery/jquery-3.7.1.min.js" />
+        <script src="vendor/bootstrap-5.3.5-dist/js/bootstrap.bundle.min.js" />
         
-        <script src="js/i18n.js"></script>
+        <script src="js/i18n.js" />
         
     </xsl:template>
 </xsl:stylesheet>

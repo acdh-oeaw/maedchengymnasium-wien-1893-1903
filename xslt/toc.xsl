@@ -41,13 +41,13 @@
                                     <xsl:value-of select="$project_short_title"/>
                                 </a>
                             </li>
-                            <li class="breadcrumb-item active" aria-current="page">
+                            <li class="breadcrumb-item active" aria-current="page" data-i18n="navbar__gallery">
                                 <xsl:value-of select="$doc_title"/>
                             </li>
                         </ol>
                     </nav>
                     <div class="container">
-                        <h1><xsl:value-of select="$doc_title"/></h1>
+                        <h1 data-i18n="navbar__gallery"><xsl:value-of select="$doc_title"/></h1>
                         <div id="custom-info-box" class="text-muted small text-center"></div>
                         <table id="myTable" class="table table-striped">
                             <thead>

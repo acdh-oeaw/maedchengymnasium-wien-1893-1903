@@ -5,8 +5,8 @@
     exclude-result-prefixes="xs math"
     version="3.0">
     <xsl:template name="datatables_import">
-    <link rel="stylesheet" href="vendor/datatables/datatables.min.css" />
-    <link rel="stylesheet" href="js/datatables_custom/datatables_custom.css" />
-    <script src="vendor/datatables/datatables.min.js" ></script>
+       <link rel="stylesheet" href="vendor/datatables/datatables.min.css" />
+       <link rel="stylesheet" href="js/datatables_custom/datatables_custom.css" />
+       <script src="vendor/datatables/datatables.min.js" />
     </xsl:template>
 </xsl:stylesheet>

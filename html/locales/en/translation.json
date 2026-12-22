@@ -1,5 +1,4 @@
 {
-    "navbar__skip": "Skip to main content",
     "navbar__project": "Project",
     "navbar__about": "About the project",
     "navbar__toc": "Edition units",
@@ -10,5 +9,13 @@
     "navbar__places": "Places",
     "navbar__orgs": "Institutions",
     "navbar__works": "Works",
-    "navbar__search": "Search"
+    "navbar__search": "Search",
+    "navbar__imprint": "Imprint",
+    "navbar__gallery": "Gallery",
+    "navbar__skip": "Skip",
+    "navbar__data": "Data Visualisation",
+    "blockquote__zitation": "How to cite",
+    "blockquote__hrsg": "edited by",
+    "team__pi": "Principal Investigator",
+    "about__title": "About the project"
 }

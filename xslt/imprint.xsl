@@ -13,6 +13,7 @@
 
     <xsl:template match="/">
         <xsl:variable name="doc_title" select="'Impressum'"/>
+
         <html class="h-100" lang="{$default_lang}">
             <head>
                 <xsl:call-template name="html_head">
@@ -30,13 +31,13 @@
                                     <xsl:value-of select="$project_short_title"/>
                                 </a>
                             </li>
-                            <li class="breadcrumb-item active" aria-current="page">
+                            <li class="breadcrumb-item active" aria-current="page"  data-i18n="navbar__imprint">
                                 <xsl:value-of select="$doc_title"/>
                             </li>
                         </ol>
                     </nav>
                     <div class="container">
-                        <h1><xsl:value-of select="$doc_title"/></h1>
+                        <h1 data-i18n="navbar__imprint"><xsl:value-of select="$doc_title"/></h1>
                         <xsl:for-each select=".//div">
                             <xsl:copy>
                                 <xsl:copy-of select="."/>

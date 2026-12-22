@@ -1,13 +1,20 @@
-key,de,en,it
-navbar__project,Projekt,Project,Progetto
-navbar__about,Über das Projekt,About the project,Sul progetto
-navbar__toc,Editionseinheiten,Edition units,Unità di edizione
-navbar__nofacs,Ohne Faksimiles,Without facsimiles,Senza fax
-navbar__withfacs,Mit Faksimiles,With facsimiles,Con i fax
-navbar__register,Register,Register,Registrati
-navbar__persons,Personen,Person,Persone
-navbar__places,Orte,Places,Luoghi
-navbar__orgs,Organisationen,Institutions,Organizzazioni
-navbar__works,Werke,Works,Opere
-navbar__search,Suche,Search,Cercare
-navbar__imprint,Impressum,Imprint,Impronta
+key,de,en
+navbar__project,Projekt,Project
+navbar__about,Über das Projekt,About the project
+navbar__toc,Editionseinheiten,Edition units
+navbar__nofacs,Ohne Faksimiles,Without facsimiles
+navbar__withfacs,Mit Faksimiles,With facsimiles
+navbar__register,Register,Register
+navbar__persons,Personen,Person
+navbar__places,Orte,Places
+navbar__orgs,Organisationen,Institutions
+navbar__works,Werke,Works
+navbar__search,Suche,Search
+navbar__imprint,Impressum,Imprint
+navbar__gallery,Digitalisate,Gallery
+navbar__skip,Skip,Skip
+navbar__data,Datenvisualisierung,Data Visualisation
+blockquote__zitation,Zitation,How to cite
+blockquote__hrsg,herausgegeben von,edited by
+team__pi,Projektleitung,Principal Investigator
+about__title,Über das Projekt,About the project

@@ -5,8 +5,8 @@
     <xsl:template name="typesense_libs">
 
         <link rel="stylesheet" href="vendor/instantsearch-themes/algolia-min.css"/>
-        <script src="vendor/instantsearch/instantsearch.production.min.js"></script>
-        <script src="vendor/typesense-instantsearch-adapter/typesense-instantsearch-adapter.min.js"></script>
+        <script src="vendor/instantsearch/instantsearch.production.min.js" />
+        <script src="vendor/typesense-instantsearch-adapter/typesense-instantsearch-adapter.min.js" />
 
     </xsl:template>
 </xsl:stylesheet>

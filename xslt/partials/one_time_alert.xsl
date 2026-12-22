@@ -9,9 +9,9 @@
                 <strong class="text-center fs-2">
                     Beta Version
                 </strong>
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close" />
             </div>
         </div>
-        <script type="text/javascript" src="js/one_time_alert.js"></script>
+        <script type="text/javascript" src="js/one_time_alert.js" />
     </xsl:template>
 </xsl:stylesheet>

@@ -25,13 +25,13 @@
 
         <link href="vendor/bootstrap-5.3.5-dist/css/bootstrap.min.css" rel="stylesheet"/>
         <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.min.css" />
-        <link rel="stylesheet" href="css/style.css" type="text/css"></link>
+        <link rel="stylesheet" href="css/style.css" type="text/css" />
         
         
-        <script src="vendor/i18next/i18next.min.js"></script>
-        <script src="vendor/i18next/jquery-i18next.min.js"></script>
-        <script src="vendor/i18next//i18nextBrowserLanguageDetector.min.js"></script>
-        <script src="vendor/i18next/i18nextHttpBackend.min.js"></script>
+        <script src="vendor/i18next/i18next.min.js" />
+        <script src="vendor/i18next/jquery-i18next.min.js" />
+        <script src="vendor/i18next//i18nextBrowserLanguageDetector.min.js" />
+        <script src="vendor/i18next/i18nextHttpBackend.min.js" />
         
     </xsl:template>
 </xsl:stylesheet>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:base="https://acdh-oeaw.github.io/dse-static-cookiecutter" xml:id="about.xml">
+   <teiHeader>
+        <fileDesc>
+           <titleStmt>
+              <title type="main">Team</title>
+              <title type="sub" />
+           </titleStmt>
+           <publicationStmt>
+              <publisher ref="https://d-nb.info/gnd/1123037736">Austrian Centre for Digital Humanities</publisher>
+              <pubPlace>Wien</pubPlace>
+              <date when="2026">2026</date>
+              <availability>
+                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+              </availability>
+           </publicationStmt>
+           <publicationStmt>                                                                                                                                                                                                                                                     
+              <publisher ref="https://d-nb.info/gnd/1123037736">Austrian Centre for Digital Humanities</publisher>
+              <pubPlace>Wien</pubPlace>
+              <date when="2026">2026</date>
+              <availability>
+                <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+              </availability>
+           </publicationStmt>
+           <sourceDesc>
+              <p>born digital</p>
+           </sourceDesc>
+        </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+	      <div type="section">
+            <head data-i18n="team__pi">Projektleitung</head>
+	         <list type="unordered">
+               <item>Person 1</item>
+            </list>
+         </div>
+	      <div type="section">
+            <head>Technical expertise</head>
+	         <list type="unordered">
+               <item>Person 1</item>
+               <item>Person 2</item>
+            </list>
+         </div>
+      </body>
+   </text>
+  </TEI>

@@ -25,29 +25,17 @@
                                     <li>
                                         <a class="dropdown-item" href="imprint.html" data-i18n="navbar__imprint"/>
                                     </li>
+                                    <li>
+                                        <a class="dropdown-item" href="team.html">Team</a>
+                                    </li>
                                 </ul>
                             </li>
 
                             <li class="nav-item">
-                                <a class="nav-link" href="toc.html" data-i18n="navbar__nofacs"/>
+                                <a title="Personen" class="nav-link" href="data.html" data-i18n="navbar__data"/>
                             </li>
-
-                            <li class="nav-item dropdown disabled">
-                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="navbar__register"/>
-                                <ul class="dropdown-menu">
-                                    <li>
-                                        <a class="dropdown-item" href="listperson.html" data-i18n="navbar__persons"/>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item" href="listplace.html" data-i18n="navbar__places"/>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item" href="listorg.html" data-i18n="navbar__orgs"/>
-                                    </li>
-                                    <li>
-                                        <a class="dropdown-item" href="listbibl.html" data-i18n="navbar__works"/>
-                                    </li>
-                                </ul>
+                            <li class="nav-item">
+                                <a title="Digitalisate" class="nav-link" href="toc.html" data-i18n="navbar__gallery"/>
                             </li>
                             <li class="nav-item">
                                 <a title="API" class="nav-link" href="api.xml">API</a>

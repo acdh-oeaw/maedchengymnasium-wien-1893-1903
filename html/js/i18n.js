@@ -1,11 +1,12 @@
 const lngs = {
   en: { nativeName: 'English' },
   de: { nativeName: 'Deutsch' },
-  it: { nativeName: 'Italiano' }
+  /* it: { nativeName: 'Italiano' } */
 };
 
 const rerender = () => {
   $('body').localize();
+  document.documentElement.lang = i18next.resolvedLanguage;
 }
 
 $(function () {
@@ -43,3 +44,4 @@ $(function () {
       rerender();
     });
 });
+
