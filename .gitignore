@@ -7,7 +7,7 @@ html/beacon.txt
 data/imprint.xml
 
 data/indices/*.xml
-data/editions/*.xml
+#  data/editions/*.xml
 # data/meta/*.xml
 
 
