@@ -28,7 +28,7 @@
                 <body>
                     <list>
                         <head>Editions</head>
-                        <xsl:for-each select="collection('../data/editions?select=*.xml')//tei:TEI">
+                        <xsl:for-each select="collection('../data/data?select=*.xml')//tei:TEI">
                             <xsl:sort>
                                 <xsl:value-of select="current()/@xml:id"/>
                             </xsl:sort>
