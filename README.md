@@ -46,7 +46,7 @@
 
 ## publish as GitHub Page
 
-* go to https://https://github.com/acdh-oeaw/maedchengymnasium-wien-1893-1903/actions/workflows/build.yml
+* go to https://github.com/acdh-oeaw/maedchengymnasium-wien-1893-1903/actions/workflows/build.yml
 * click the `Run workflow` button
 
 ## Python scripting
