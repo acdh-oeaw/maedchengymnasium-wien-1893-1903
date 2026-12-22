@@ -58,7 +58,7 @@
                             </thead>
                             <tbody>
                                 <xsl:for-each
-                                    select="collection('../data/editions?select=*.xml')//tei:TEI">
+                                    select="collection('../data/data?select=*.xml')//tei:TEI">
                                     <xsl:variable name="link2doc">
                                         <xsl:value-of select="replace(./@xml:id, '.xml', '.html')"/>
                                     </xsl:variable>
