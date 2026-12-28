@@ -28,6 +28,7 @@
                     <xsl:with-param name="zoteroTitle" select="$doc_title"></xsl:with-param>
                 </xsl:call-template>
                 <xsl:call-template name="datatables_import"/>
+                <link rel="stylesheet" href="css/data-explorer.css"/>
                 
             </head>
             
@@ -48,6 +49,18 @@
                     </nav>
                     <div class="container">
                         <h1 data-i18n="navbar__gallery"><xsl:value-of select="$doc_title"/></h1>
+                        <section class="mb-4" aria-labelledby="gallery-heading">
+                            <h2 id="gallery-heading" class="explorer-heading">Gallery of Digitized Objects</h2>
+                            <p id="gallery-status" role="status">Loading digitized objects…</p>
+                            <div class="explorer-gallery">
+                                <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                                    <button id="gallery_prev" class="btn btn-outline-secondary btn-sm" type="button" disabled="disabled">← Previous</button>
+                                    <span id="gallery_page" role="status"></span>
+                                    <button id="gallery_next" class="btn btn-outline-secondary btn-sm" type="button" disabled="disabled">Next →</button>
+                                </div>
+                                <div id="gallery_grid" class="explorer-gallery-grid"></div>
+                            </div>
+                        </section>
                         <div id="custom-info-box" class="text-muted small text-center"></div>
                         <table id="myTable" class="table table-striped">
                             <thead>
@@ -58,7 +71,7 @@
                             </thead>
                             <tbody>
                                 <xsl:for-each
-                                    select="collection('../data/data?select=*.xml')//tei:TEI">
+                                    select="collection('../data/datasets?select=*.xml')//tei:TEI">
                                     <xsl:variable name="link2doc">
                                         <xsl:value-of select="replace(./@xml:id, '.xml', '.html')"/>
                                     </xsl:variable>
@@ -84,6 +97,7 @@
                 </main>
                 <xsl:call-template name="html_footer"/>
                 <script src="js/datatables_custom/datatables_custom.js"></script>
+                <script src="js/digitized-gallery.js"></script>
             </body>
         </html>
     </xsl:template>

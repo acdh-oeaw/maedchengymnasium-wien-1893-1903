@@ -44,6 +44,24 @@
 * `uv run -m http.server`
 * go to [http://0.0.0.0:8000/](http://0.0.0.0:8000/)
 
+## Data explorer
+
+The explorer uses `html/data/explorer.json`. It currently contains a few example
+records, not the complete school-record dataset. Replace `records` with the
+project data and set `example` to `false` when the complete dataset is ready.
+Each record uses the table's column names (for example `FirstName`, `LastName`,
+`Year`, and `ID`); use the starting year in `Year`, such as `1897-98`.
+Optional `latitude` and `longitude` fields locate an address on the map;
+`thumbnail_url` and `image_url` supply images in the gallery on `toc.html`.
+The gallery links back to the corresponding pupil in the data explorer.
+Records sharing an `ID` are treated as the same pupil. Missing coordinates and
+images are not invented.
+
+The filtered CSV contains the displayed table columns; the full CSV contains
+all fields in the loaded file. The digitized-object ZIP is not available in
+this static version. Serve the site over HTTP as above so the browser can load
+the data file; the map tiles and linked images also require network access.
+
 ## publish as GitHub Page
 
 * go to https://github.com/acdh-oeaw/maedchengymnasium-wien-1893-1903/actions/workflows/build.yml
