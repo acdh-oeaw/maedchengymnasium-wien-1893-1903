@@ -1,6 +1,6 @@
 (() => {
     const columns = [
-        'Organization', 'digitized_objcsvect', 'Year', 'class', 'ID', 'FirstName',
+        'Organization', 'digitized_object', 'Year', 'class', 'ID', 'FirstName',
         'LastName', 'Name_Variants', 'DateOfBirth', 'TGN_LocationOfBirth',
         'LocationOfBirth', 'Religion', 'Profession', 'AcademicFamily', 'Sector'
     ];
@@ -177,7 +177,7 @@
         table.columns.adjust();
     });
 
-    fetch('data/explorer.json')
+    fetch('data/explorer-master.json')
         .then((response) => {
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             return response.json();

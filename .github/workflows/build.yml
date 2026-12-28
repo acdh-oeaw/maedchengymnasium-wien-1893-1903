@@ -41,6 +41,8 @@ jobs:
         uses: astral-sh/setup-uv@v10.4.0 
       - name: Fetch the data
         run: ./shellscripts/fetch_data.sh
+      - name: Prepare explorer data
+        run: ./shellscripts/prepare_explorer_data.sh
       - name: Build the app
         run: ant
       - name: Setup Pages
