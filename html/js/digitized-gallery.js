@@ -49,7 +49,7 @@
 
     element('gallery_prev').addEventListener('click', () => { page -= 1; render(); });
     element('gallery_next').addEventListener('click', () => { page += 1; render(); });
-    fetch('data/explorer.json')
+    fetch('data/explorer-master.json')
         .then((response) => {
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             return response.json();
