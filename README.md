@@ -12,6 +12,10 @@
 * run `./shellscripts/fetch_data.sh`
 * run `ant`
 
+The fetch script downloads the master CSV and data dictionary from the
+[OSF data component](https://osf.io/8ezcg/) into `data/datasets/`.
+These downloads do not yet replace the example data used by the explorer.
+
 > [!NOTE]
 > The `build.xml` triggered by the `ant` command presumes the following folder-file structure in the data repo:
 >
