@@ -1,6 +1,6 @@
 (() => {
     const columns = [
-        'Organization', 'digitized_object', 'Year', 'class', 'ID', 'FirstName',
+        'Organization', 'digitized_objcsvect', 'Year', 'class', 'ID', 'FirstName',
         'LastName', 'Name_Variants', 'DateOfBirth', 'TGN_LocationOfBirth',
         'LocationOfBirth', 'Religion', 'Profession', 'AcademicFamily', 'Sector'
     ];
